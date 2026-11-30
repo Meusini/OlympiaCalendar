@@ -1,6 +1,6 @@
 {
  "note": "team code -> poolId of the pool the team plays in now. Written by update.js.",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "teams": {
   "D-1": {
    "poolId": "11767",
@@ -241,10 +241,6 @@
   "U19G-3": {
    "poolId": "12208",
    "division": "U19 Girls - Reg. 3 E"
-  },
-  "U8B-7": {
-   "poolId": "12230",
-   "division": "U8 Boys - Reg. 2 A"
   },
   "U9B-1|indoor": {
    "poolId": "12454",
